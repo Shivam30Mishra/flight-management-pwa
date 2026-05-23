@@ -212,6 +212,23 @@ export default function Home() {
       {/* STEP 1: Flight Search & Results */}
       {bookingStep === 1 && (
         <div className="space-y-6">
+          {/* Stunning Airline Hero Section */}
+          <div className="relative h-60 md:h-64 w-full rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+            <img
+              src="/hero_sunset.png"
+              alt="AeroQuest Flight Portal"
+              className="absolute inset-0 w-full h-full object-cover brightness-[0.75] select-none"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#090d16]/95 via-[#090d16]/20 to-transparent flex flex-col justify-end p-6">
+              <h1 className="text-2xl md:text-3xl font-black tracking-tight text-white">
+                Discover the Skies with <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">AeroQuest</span>
+              </h1>
+              <p className="text-slate-300 text-xs md:text-sm font-medium mt-1 max-w-lg leading-relaxed">
+                Book premium direct flights across the globe. Select your cabin seats, manage your schedule, and experience seamless travel.
+              </p>
+            </div>
+          </div>
+
           <form onSubmit={handleSearch} className="glass-panel p-6 rounded-3xl space-y-4">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
               {/* Origin Dropdown */}
